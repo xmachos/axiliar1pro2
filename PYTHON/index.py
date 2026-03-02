@@ -25,20 +25,12 @@ class Instrumento:
     def __str__(self):
         return f"Instrumento: {self.nombre}, Material: {self.material}, Tipo: {self.tipo}"
 if __name__ == "__main__":
-
-    # 2 objetos Anime
     anime1 = Anime("Naruto", "Acción", 220)
     anime2 = Anime("One Piece", "Aventura", 1000)
-
-    # 2 objetos Televisor
     tv1 = Televisor("Samsung", 1080, "LED")
     tv2 = Televisor("LG", 4, "OLED")
-
-    # 2 objetos Instrumento
     inst1 = Instrumento("Guitarra", "Madera", "Cuerda")
     inst2 = Instrumento("Flauta", "Metal", "Aire")
-
-    # Mostrar datos
     print(anime1)
     print(anime2)
     print(tv1)
